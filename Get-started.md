@@ -5,7 +5,7 @@ To install:
 * [Helm Client](https://docs.helm.sh/using_helm/#installing-helm): Run _./get_helm.sh_.
 * Optional: [SpringToolSuite](https://spring.io/tools/sts) as IDE
 
-Commands (from the Spring_Docker directory)
+Commands/ Scripts (from the Spring_Docker directory)
 
 * Start Minikube by running _./start_minikube.sh_.
 * Create the jars of all Spring web applications by running _./create_jars.sh_.
