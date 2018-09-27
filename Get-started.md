@@ -16,4 +16,4 @@ Commands/ Scripts (from the Spring_Docker directory)
 * Close them by running _./clean_all.sh_.
 * Close Minikube by running _./close_minikube.sh_.
 
-For a specific Spring web application use the _create_jar.sh_, _start_docker.sh or _clean_docker.sh scripts in its directory.
+For a specific Spring web application use the _create_jar.sh_, _start_docker.sh_ or _clean_docker.sh_ scripts in its directory.
